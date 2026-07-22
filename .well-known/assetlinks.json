@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.csj3814_create.neonglide",
+        "sha256_cert_fingerprints": ["C4:EB:9E:5B:8F:DC:0A:9A:4B:22:3C:4B:F5:EA:74:20:10:2F:C8:90:F5:3C:AA:D3:93:FA:C6:84:9A:FC:C4:C7"]
+      }
+    }]
